@@ -28,7 +28,7 @@ Linux, Python 3.12, Chromium 158 y Playwright. 49 pruebas Python aprobadas y 46 
 # Antecedentes de la versión 1.1.0 · Evidencia histórica
 
 # Auditoría de producto 2 · Portafolio de Over
-29 de diciembre de 2026 · Entrega privada para evaluación del propietario · Desarrollo asistido por IA
+29 de diciembre de 2026 · Informe técnico de portafolio
 
 ## Recomendación para presentarlo
 
@@ -137,7 +137,7 @@ Se leyó la configuración YAML de los workflows y se validó la sintaxis de sus
 29 de diciembre de 2026 · Laboratorio privado de Over · Versiones de entrada DialogGuard UI 0.3, KnowledgeGuard 1.0 y FlowOps 1.0
 
 ## Decisión comercial
-Quien revisa una demostración necesita seguir una decisión y su prueba. Una empresa ficticia, Tienda Norte, quiere corregir respuestas, publicar políticas de devolución con fechas y evitar tickets repetidos. Estos son ejercicios independientes de portafolio, desarrollados con asistencia de IA, sin relación contractual, conexión con LOVI ni acceso a clientes. Las oportunidades son hipótesis sobre una muestra documental. No hay estudio de cuota, ahorro real, disposición de pago ni prueba de exclusividad.
+Quien revisa una demostración necesita seguir una decisión y su prueba. Una empresa ficticia, Tienda Norte, quiere corregir respuestas, publicar políticas de devolución con fechas y evitar tickets repetidos. Estos son ejercicios independientes de portafolio, sin relación contractual, conexión con LOVI ni acceso a clientes. Las oportunidades son hipótesis sobre una muestra documental. No hay estudio de cuota, ahorro real, disposición de pago ni prueba de exclusividad.
 
 ## Matriz priorizada antes de tocar código
 P0 trata errores que invalidan decisiones o pueden ocasionar duplicaciones. P1 mejora la capacidad de explicar, reproducir o restaurar el resultado. P2 exige trabajo operativo o validación externa. El impacto indicado es esperado.

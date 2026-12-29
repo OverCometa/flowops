@@ -17,7 +17,7 @@ Extrae todo el ZIP en una carpeta privada y escribible. Instala Python 3.12 con 
 3. Usa una clave nueva y selecciona Confirmación y consulta fallidas. La entrega queda incierta. Conserva los datos, elige Sin fallos y pulsa **Consultar estado**. El ticket ya existía. Revisa el historial y descarga el informe.
 4. Para simular recuperación tras 503 usa otra clave nueva y el escenario HTTP 503 y recuperación. Se intenta crear, se comprueba la ausencia y se reintenta con la misma clave.
 
-Pulsa Intro en la terminal para cerrar el iniciador. Las descargas permanecen. Para conocer el contrato y probar un proceso independiente lee CONEXION.md. Las aplicaciones se desarrollaron con asistencia de IA. Son ejercicios independientes de portafolio sin relación contractual ni integración con LOVI.
+Pulsa Intro en la terminal para cerrar el iniciador. Las descargas permanecen. Para conocer el contrato y probar un proceso independiente lee CONEXION.md. Son ejercicios independientes de portafolio sin relación contractual ni integración con LOVI.
 
 
 Comprueba si una solicitud quedó guardada cuando se pierde la respuesta y evita repetir el mismo trabajo.
@@ -56,4 +56,4 @@ Extrae el ZIP completo en una carpeta privada con permiso de escritura. Instala 
 
 **Para ver sin instalar.** Abre evidence/Guia.mp4. El video de 24 segundos resume la práctica mediante capturas reales. Las imágenes de escritorio y móvil están en evidence. La aplicación funciona con botones y servidor reales, el video solo ilustra el recorrido. 
 
-Desarrollo asistido por IA. Ejercicio de portafolio independiente. Sin vínculo contractual, integración, acceso a clientes ni certificación de producción.
+Ejercicio de portafolio independiente. Sin vínculo contractual, integración, acceso a clientes ni certificación de producción.
