@@ -1,0 +1,9 @@
+1440 bloqueo axe []
+1440 propio axe []
+1440 blank, new data, template, failure, outcome and download OK
+390 bloqueo axe []
+390 propio axe []
+390 blank, new data, template, failure, outcome and download OK
+320 bloqueo axe []
+320 propio axe []
+320 blank, new data, template, failure, outcome and download OK

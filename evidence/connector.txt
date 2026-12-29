@@ -1,0 +1,17 @@
+1440 config axe []
+1440 resultado axe []
+1440 fallo axe []
+1440 recuperacion axe []
+1440 False completed
+390 config axe []
+390 resultado axe []
+390 fallo axe []
+390 recuperacion axe []
+390 False completed
+320 config axe []
+320 resultado axe []
+320 fallo axe []
+320 recuperacion axe []
+320 False completed
+1440 adaptador axe []
+1440 True completed

@@ -1,0 +1,10 @@
+*
+!requirements.txt
+!app.py
+!core.py
+!static/
+!static/**
+
+!adaptador.py
+!bridge.py
+!connector.py

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FlowOps · Estudio local</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/ui.js"></script>
+    <script defer src="/static/product.js"></script>
+    <script defer src="/static/tour.js"></script>
+  </head>
+  <body class="night">
+    <a class="skip" href="#desk">Ir al espacio de trabajo</a>
+    <header>
+      <div class="wrap bar">
+        <div class="logo">
+          <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+            <rect width="34" height="34" rx="3" fill="currentColor" />
+            <g
+              fill="none"
+              stroke="var(--on)"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 10h10l4 7h6M7 24h10l4-7M13 10l4 7-4 7" />
+            </g></svg
+          >FlowOps
+        </div>
+        <nav aria-label="Vistas">
+          <button id="first">Ejecuciones</button
+          ><button id="second">Auditoría</button>
+        </nav>
+        <button
+          lang="es"
+          id="practice"
+          aria-expanded="false"
+          aria-controls="guide"
+        >
+          Probar demo
+        </button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="heading">
+        <div>
+          <small>Operaciones · Entorno local</small>
+          <h1>Monitor de flujos</h1>
+        </div>
+        <div class="actions"><a class="api-link" href="/conector">Conectar API</a>
+          <a class="btn" href="/api/report" download
+            ><svg
+              width="17"
+              height="17"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5" /></svg
+            >Informe JSON</a
+          ><button class="primary" id="new">+ Ejecución</button>
+        </div>
+      </div>
+      <div id="metrics" aria-label="Resumen"></div>
+      <p role="status" id="notice"></p>
+      <section id="desk" tabindex="-1" aria-label="Espacio de trabajo">
+        <section class="panel" id="master" aria-label="Resultados">
+          <div id="tools"></div>
+          <div id="rows"></div>
+        </section>
+        <section
+          class="panel"
+          id="detail"
+          tabindex="-1"
+          aria-label="Detalle"
+        ></section>
+      </section>
+      <footer>
+        Datos sintéticos · Los efectos se guardan solo en SQLite. Ningún mensaje
+        sale de este equipo. <button id="refresh">Actualizar</button>
+      </footer>
+    </main>
+    <dialog aria-labelledby="modalTitle">
+      <form id="form">
+        <div class="line">
+          <h2 id="modalTitle"></h2>
+          <button type="button" id="close" aria-label="Cerrar">×</button>
+        </div>
+        <div id="fields"></div>
+        <p role="alert" id="error"></p>
+        <div class="actions">
+          <button type="button" id="cancel">Cancelar</button
+          ><button class="primary" id="submit"></button>
+        </div>
+      </form>
+    </dialog>
+    <script defer src="/static/personal.js"></script>
+  </body>
+</html>

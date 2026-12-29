@@ -1,0 +1,56 @@
+[entorno]/review2/clean/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_absent (test_connector.QA.test_absent) ... ok
+test_adapter_contract_required (test_connector.QA.test_adapter_contract_required) ... ok
+test_body_limit (test_connector.QA.test_body_limit) ... ok
+test_default_off (test_connector.QA.test_default_off) ... ok
+test_destination_idempotency (test_connector.QA.test_destination_idempotency) ... ok
+test_http_failures (test_connector.QA.test_http_failures) ... ok
+test_loss (test_connector.QA.test_loss) ... ok
+test_mismatch_receipt (test_connector.QA.test_mismatch_receipt) ... ok
+test_recover (test_connector.QA.test_recover) ... ok
+test_reference_boundary (test_connector.QA.test_reference_boundary) ... ok
+test_reject_other_origin_or_credentials (test_connector.QA.test_reject_other_origin_or_credentials) ... ok
+test_single_execution (test_connector.QA.test_single_execution) ... ok
+test_uncertain (test_connector.QA.test_uncertain) ... ok
+test_unknown_and_duplicate_fields (test_connector.QA.test_unknown_and_duplicate_fields) ... ok
+test_same_note_only (test_personal.Input.test_same_note_only) ... ok
+test_single_line (test_personal.Input.test_single_line) ... ok
+test_competing_workers (test_product.Engine.test_competing_workers) ... ok
+test_idle (test_product.Engine.test_idle) ... ok
+test_limit (test_product.Engine.test_limit) ... ok
+test_lost_ack_restart (test_product.Engine.test_lost_ack_restart) ... ok
+test_manual (test_product.Engine.test_manual) ... ok
+test_not_before (test_product.Engine.test_not_before) ... ok
+test_permanent (test_product.Engine.test_permanent) ... ok
+test_roll_back (test_product.Engine.test_roll_back) ... ok
+test_route (test_product.Engine.test_route) ... ok
+test_attachment (test_product.HTTP.test_attachment) ... ok
+test_bad_origin (test_product.HTTP.test_bad_origin) ... ok
+test_bad_repair (test_product.HTTP.test_bad_repair) ... ok
+test_concurrent_identical (test_product.HTTP.test_concurrent_identical) ... ok
+test_csp (test_product.HTTP.test_csp) ... ok
+test_duplicate_and_conflict (test_product.HTTP.test_duplicate_and_conflict) ... ok
+test_health (test_product.HTTP.test_health) ... ok
+test_host (test_product.HTTP.test_host) ... ok
+test_invalid_body (test_product.HTTP.test_invalid_body) ... ok
+test_missing_header (test_product.HTTP.test_missing_header) ... ok
+test_no_store (test_product.HTTP.test_no_store) ... ok
+test_rejected_identifier (test_product.HTTP.test_rejected_identifier) ... ok
+test_size (test_product.HTTP.test_size) ... ok
+test_delay (test_product.Transitions.test_delay) ... ok
+test_hard_failure (test_product.Transitions.test_hard_failure) ... ok
+test_repaired (test_product.Transitions.test_repaired) ... ok
+test_temporary (test_product.Transitions.test_temporary) ... ok
+test_absent (test_second.Recovery.test_absent) ... ok
+test_bad_extra (test_second.Recovery.test_bad_extra) ... ok
+test_bad_reason (test_second.Recovery.test_bad_reason) ... ok
+test_copy_during_lost (test_second.Recovery.test_copy_during_lost) ... ok
+test_identifier_limit (test_second.Recovery.test_identifier_limit) ... ok
+test_race_repair (test_second.Recovery.test_race_repair) ... ok
+test_reason (test_second.Recovery.test_reason) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 6.015s
+
+OK

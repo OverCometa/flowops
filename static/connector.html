@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FlowOps · Conexión de prueba</title>
+    <link rel="stylesheet" href="/static/connector.css" />
+    <script defer src="/static/connector.js"></script>
+  </head>
+  <body class="FlowOps">
+    <header>
+      <div class="bar wrap">
+        <strong>FlowOps</strong><span>/ &nbsp; Conexión API</span
+        ><a href="/">Volver al panel</a>
+      </div>
+    </header>
+    <main class="wrap">
+      <h1>Entregar un ticket</h1>
+      <p>Comprueba qué quedó guardado si el servicio deja de responder.</p>
+      <div class="tip">
+        <strong>Cómo probarlo &nbsp; </strong
+        ><span id="guide"
+          >Envía con confirmación perdida. Busca el número guardado y repite con
+          la misma clave. Para provocar un conflicto, cambia solo la referencia
+          y vuelve a enviar.</span
+        >
+      </div>
+      <div class="grid">
+        <fieldset id="settings" aria-label="Configuración">
+          <h2>Configuración</h2>
+          <label
+            >Entorno<select id="source">
+              <option value="mock">Simulador local · sin coste</option>
+              <option id="external" value="adapter" disabled>
+                Adaptador de empresa · QA local
+              </option>
+            </select></label
+          >
+          <p class="note" id="cap">Comprobando el entorno…</p>
+          <label
+            >Destino de prueba<select id="profile">
+              <option value="tickets">Soporte · tickets</option>
+              <option value="requests">Devoluciones · solicitudes</option>
+            </select></label
+          >
+          <div class="path" id="route">POST /qa/tickets</div>
+          <label
+            >Escenario<select id="fault">
+              <option value="lost">Confirmación perdida</option>
+              <option value="uncertain">
+                Confirmación y consulta fallidas
+              </option>
+              <option value="none">Sin fallos</option>
+              <option value="recover">HTTP 503 y recuperación</option>
+              <option value="http">HTTP 503 persistente</option>
+              <option value="invalid">Respuesta inválida</option>
+              <option value="timeout">Tiempo agotado</option>
+              <option value="redirect">Redirección</option>
+              <option value="oversize">Respuesta excesiva</option>
+            </select></label
+          >
+          <label id="consentBox" hidden
+            ><input id="consent" type="checkbox" /> Confirmo que el adaptador es
+            de pruebas y los datos son ficticios.</label
+          >
+          <div class="row">
+            <button class="primary" id="run" data-action="send">
+              Enviar ticket</button
+            ><button id="lookup">Consultar estado</button>
+          </div>
+          <p class="note">
+            Hasta 3 llamadas por operación · misma clave para reintentos
+          </p>
+          <label
+            >Clave de operación<input
+              id="key"
+              value="taller-208"
+              maxlength="40" /></label
+          ><label
+            >Referencia<input id="ref" value="BICI-82" maxlength="36" /></label
+          ><label
+            >Descripción ficticia<input
+              id="note"
+              value="Revisión de la rueda trasera"
+              maxlength="240"
+          /></label>
+          <p class="note">
+            Clave de 3–40 caracteres y referencia de 2–36. Usa letras sin
+            tildes, cifras o guiones. La descripción admite 240 caracteres.
+          </p>
+        </fieldset>
+        <section id="report" aria-label="Resultados">
+          <div class="head row">
+            <h2>Resultado de la prueba</h2>
+            <button disabled id="download">Descargar informe</button>
+          </div>
+          <div role="status" id="status" tabindex="-1">
+            Pendiente de ejecutar
+          </div>
+          <div id="evidence">
+            <p>
+              La confirmación exige una respuesta con la misma clave y los
+              mismos datos. Si hay dudas, consulta antes de reenviar.
+            </p>
+          </div>
+        </section>
+      </div>
+      <footer>
+        Sesión de QA · Solo datos ficticios. Nunca introduzcas claves ni datos
+        de clientes. El informe puede contener textos e identificadores. Cierra
+        con Intro en la ventana de inicio.
+      </footer>
+    </main>
+  </body>
+</html>

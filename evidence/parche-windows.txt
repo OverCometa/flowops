@@ -1,0 +1,147 @@
+FlowOps 1.2.1 · Linux · Python 3.12
+Pruebas Python 52/52. Incluyen tres pruebas portables del contrato de inicio.
+Barridos axe-core sin infracciones detectadas en los estados probados: 46.
+El inventario nativo de py y la ejecucion de los .cmd requieren Windows.
+INICIAR.py con las opciones extraidas de los iniciadores
+FlowOps CONECTAR --check --no-browser /conector OK
+FlowOps CONECTAR --no-browser /conector OK
+FlowOps INICIAR --check --no-browser /#practica OK
+FlowOps INICIAR --no-browser /#practica OK
+FlowOps MIS-EJEMPLOS --check --no-browser /?personal=1 OK
+FlowOps MIS-EJEMPLOS --no-browser /?personal=1 OK
+
+
+--- practice ---
+1440 0 axe []
+1440 1 axe []
+1440 2 axe []
+1440 3 axe []
+390 0 axe []
+390 1 axe []
+390 2 axe []
+390 3 axe []
+320 0 axe []
+320 1 axe []
+320 2 axe []
+320 3 axe []
+
+--- personal ---
+1440 bloqueo axe []
+1440 propio axe []
+1440 blank, new data, template, failure, outcome and download OK
+390 bloqueo axe []
+390 propio axe []
+390 blank, new data, template, failure, outcome and download OK
+320 bloqueo axe []
+320 propio axe []
+320 blank, new data, template, failure, outcome and download OK
+
+--- browser ---
+Chromium 158.0.8127.0
+01-1366 axe []
+02-1366 axe []
+03-1366 axe []
+04-1366 axe []
+OK 1366
+01-390 axe []
+02-390 axe []
+03-390 axe []
+04-390 axe []
+OK 390
+01-320 axe []
+OK 320
+
+--- unit ---
+[entorno]/connector5/tester/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_absent (test_connector.QA.test_absent) ... ok
+test_adapter_contract_required (test_connector.QA.test_adapter_contract_required) ... ok
+test_body_limit (test_connector.QA.test_body_limit) ... ok
+test_default_off (test_connector.QA.test_default_off) ... ok
+test_destination_idempotency (test_connector.QA.test_destination_idempotency) ... ok
+test_http_failures (test_connector.QA.test_http_failures) ... ok
+test_loss (test_connector.QA.test_loss) ... ok
+test_mismatch_receipt (test_connector.QA.test_mismatch_receipt) ... ok
+test_recover (test_connector.QA.test_recover) ... ok
+test_reference_boundary (test_connector.QA.test_reference_boundary) ... ok
+test_reject_other_origin_or_credentials (test_connector.QA.test_reject_other_origin_or_credentials) ... ok
+test_single_execution (test_connector.QA.test_single_execution) ... ok
+test_uncertain (test_connector.QA.test_uncertain) ... ok
+test_unknown_and_duplicate_fields (test_connector.QA.test_unknown_and_duplicate_fields) ... ok
+test_same_note_only (test_personal.Input.test_same_note_only) ... ok
+test_single_line (test_personal.Input.test_single_line) ... ok
+test_competing_workers (test_product.Engine.test_competing_workers) ... ok
+test_idle (test_product.Engine.test_idle) ... ok
+test_limit (test_product.Engine.test_limit) ... ok
+test_lost_ack_restart (test_product.Engine.test_lost_ack_restart) ... ok
+test_manual (test_product.Engine.test_manual) ... ok
+test_not_before (test_product.Engine.test_not_before) ... ok
+test_permanent (test_product.Engine.test_permanent) ... ok
+test_roll_back (test_product.Engine.test_roll_back) ... ok
+test_route (test_product.Engine.test_route) ... ok
+test_attachment (test_product.HTTP.test_attachment) ... ok
+test_bad_origin (test_product.HTTP.test_bad_origin) ... ok
+test_bad_repair (test_product.HTTP.test_bad_repair) ... ok
+test_concurrent_identical (test_product.HTTP.test_concurrent_identical) ... ok
+test_csp (test_product.HTTP.test_csp) ... ok
+test_duplicate_and_conflict (test_product.HTTP.test_duplicate_and_conflict) ... ok
+test_health (test_product.HTTP.test_health) ... ok
+test_host (test_product.HTTP.test_host) ... ok
+test_invalid_body (test_product.HTTP.test_invalid_body) ... ok
+test_missing_header (test_product.HTTP.test_missing_header) ... ok
+test_no_store (test_product.HTTP.test_no_store) ... ok
+test_rejected_identifier (test_product.HTTP.test_rejected_identifier) ... ok
+test_size (test_product.HTTP.test_size) ... ok
+test_delay (test_product.Transitions.test_delay) ... ok
+test_hard_failure (test_product.Transitions.test_hard_failure) ... ok
+test_repaired (test_product.Transitions.test_repaired) ... ok
+test_temporary (test_product.Transitions.test_temporary) ... ok
+test_absent (test_second.Recovery.test_absent) ... ok
+test_bad_extra (test_second.Recovery.test_bad_extra) ... ok
+test_bad_reason (test_second.Recovery.test_bad_reason) ... ok
+test_copy_during_lost (test_second.Recovery.test_copy_during_lost) ... ok
+test_identifier_limit (test_second.Recovery.test_identifier_limit) ... ok
+test_race_repair (test_second.Recovery.test_race_repair) ... ok
+test_reason (test_second.Recovery.test_reason) ... ok
+test_actual_version_predicate (test_windows_launcher.LauncherContract.test_actual_version_predicate) ... ok
+test_inventory_and_override (test_windows_launcher.LauncherContract.test_inventory_and_override) ... ok
+test_three_entry_points (test_windows_launcher.LauncherContract.test_three_entry_points) ... ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 6.137s
+
+OK
+
+--- acceptance ---
+158.0.8127.0
+1440 entrada axe []
+1440 confirmado axe []
+response dropped after commit, collision, repair reason, empty, no commit, retry, slow read OK
+OK 1440 logs clean for sample markers
+390 entrada axe []
+390 confirmado axe []
+response dropped after commit, collision, repair reason, empty, no commit, retry, slow read OK
+OK 390 logs clean for sample markers
+320 entrada axe []
+320 confirmado axe []
+response dropped after commit, collision, repair reason, empty, no commit, retry, slow read OK
+OK 320 logs clean for sample markers
+
+--- connector ---
+1440 config axe []
+1440 resultado axe []
+1440 fallo axe []
+1440 recuperacion axe []
+1440 False completed
+390 config axe []
+390 resultado axe []
+390 fallo axe []
+390 recuperacion axe []
+390 False completed
+320 config axe []
+320 resultado axe []
+320 fallo axe []
+320 recuperacion axe []
+320 False completed
+1440 adaptador axe []
+1440 True completed
